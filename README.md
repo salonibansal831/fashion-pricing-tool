@@ -4,7 +4,7 @@ A data-driven pricing framework for fashion brands, built by analyzing real mark
 
 ![Cover](cover.jpg)
 
-**Live interactive tool:** [link once shared via Google Sheets]
+**Live interactive tool:** [https://docs.google.com/spreadsheets/d/1a2e3plSQMrT2Fgi61L3Cz9W18zvpOLv7/edit?usp=sharing&ouid=112355863715279801620&rtpof=true&sd=true]
 
 ## The Business Question
 Pricing a fashion product is rarely just "cost plus margin" — it's a positioning decision. A new or growing brand needs to know: given our target customer and category, what should we actually charge, and why? This tool answers that with real comparative data instead of guesswork.
