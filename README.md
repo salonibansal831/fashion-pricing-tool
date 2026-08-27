@@ -2,6 +2,10 @@
 
 A data-driven pricing framework for fashion brands, built by analyzing real market pricing across the luxury-to-fast-fashion spectrum — Dior, Coach, Mango, and H&M.
 
+![Cover](cover.jpg)
+
+**Live interactive tool:** [link once shared via Google Sheets]
+
 ## The Business Question
 Pricing a fashion product is rarely just "cost plus margin" — it's a positioning decision. A new or growing brand needs to know: given our target customer and category, what should we actually charge, and why? This tool answers that with real comparative data instead of guesswork.
 
@@ -17,6 +21,8 @@ A 7-sheet Excel workbook:
 
 ## The Interactive Pricing Tool
 
+![Pricing Tool](pricing_tool.jpg)
+
 Select a positioning tier (Luxury / Accessible Luxury / Premium High Street / Fast Fashion), a category (Handbag / Shoes / Accessories), and a target customer (Millennials / Gen Z), and the tool returns a specific price range and a written strategic recommendation — pulled from a 21-combination lookup table built from the underlying market data, not generic advice.
 
 Example output for **Luxury / Handbag / Millennials**: recommended range **$2,000–$5,000+**, strategy: *"Maintain premium pricing to reinforce exclusivity. Never discount. Use waitlists."*
@@ -28,6 +34,8 @@ A few of the 6 strategic insights the analysis surfaced:
 - **There's a real gap between Premium High Street (~$98 avg) and Accessible Luxury (~$271 avg)** — an underserved middle market for brands that can deliver quality above mass-market pricing while staying below true accessible-luxury price floors.
 
 ## Raw Data
+
+![Raw Data](raw_data.jpg)
 
 24 real SKUs, each tagged with brand, positioning tier, category, material, product type, logo visibility, style category, entry/core status, target customer, and price tier — the underlying dataset every other sheet in the workbook is built from.
 
